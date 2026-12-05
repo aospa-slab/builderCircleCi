@@ -28,7 +28,7 @@ else
     git clone $kernel_src kernel_src
 fi
 
-wget https://github.com/SourceLab081/files/raw/refs/heads/main/telegramUploader.sh && chmod +x telegramUploader.sh
+wget https://github.com/aospa-slab/builderCircleCi/raw/refs/heads/main/telegramUploader.sh && chmod +x telegramUploader.sh
 git clone --depth=1 -b master https://github.com/SourceLab081/AnyKernel3 "$AK3_DIR";
 if [ "$eva" = "yes" ]; then
     cd $curDir/folds
@@ -170,7 +170,7 @@ fi
 make O=out $DEFCONFIG
 make O=out olddefconfig KCONFIG_NONINTERACTIVE=y < /dev/null
 
-wget https://github.com/SourceLab081/files/raw/refs/heads/main/uploadToGithub.sh
+wget https://github.com/aospa-slab/builderCircleCi/raw/refs/heads/main/uploadToGithub.sh
 
 echo -e "\nStarting compilation...\n"
 
