@@ -23,9 +23,9 @@ wget https://github.com/SourceLab081/files/raw/refs/heads/main/build_kernel.sh
 #main-a16-sm8250-base-ksun-susfs 
 # bpf_gf-fog/arch/arm64/configs/vendor/fog-halium_defconfig
 export config="vendor/fog-perf_defconfig"
-export variant="gf"
-export eva="no" proton="yes" KSUN_SUSFS="no" PATCH_SUSFS="no" fromFile="no" halium="no"
-export branch="fog-perf" repo="SourceLab081/greenforce"
+export variant="aospa"
+export eva="no" proton="yes" KSUN_SUSFS="yes" PATCH_SUSFS="no" fromFile="no" halium="no"
+export branch="fog_new_aospa" repo="SourceLab081/greenforce"
 
 if [ "$KSUN_SUSFS" = "yes" ]; then
      export kernel_src=" --recurse-submodules " 
