@@ -11,7 +11,6 @@ sudo swapon /dev/zram0
 
 # wget -O AndroidOne-fog-OTA-20260103-1217.zip https://phoenixnap.dl.sourceforge.net/project/dv-work/rom/AndroidOne-fog-OTA-20260103-1217.zip?viasf=1
 #wget https://github.com/SourceLab081/files/raw/refs/heads/main/uploadToGithub.sh
-#. uploadToGithub.sh AndroidOne-fog-OTA-20260103-1217.zip
 sudo apt install -y libc++-dev build-essential git bc kmod cpio flex cpio libncurses5-dev bison libssl-dev libelf-dev curl zip unzip 
 #curl https://github.com/SourceLab081/files/raw/refs/heads/main/build_kernel.sh | bash
 wget https://github.com/SourceLab081/files/raw/refs/heads/main/build_kernel.sh
