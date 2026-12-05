@@ -14,7 +14,7 @@ sudo swapon /dev/zram0
 export DEBIAN_FRONTEND=noninteractive
 #echo "restart no" | sudo tee /etc/needrestart/needrestart.conf
 sudo apt-get update
-sudo apt-get -y upgrade
+#sudo apt-get -y upgrade
 sudo apt install -y libc++-dev build-essential git bc kmod cpio flex cpio libncurses5-dev bison libssl-dev libelf-dev curl zip unzip 
 #curl https://github.com/SourceLab081/files/raw/refs/heads/main/build_kernel.sh | bash
 wget https://github.com/SourceLab081/files/raw/refs/heads/main/build_kernel.sh
