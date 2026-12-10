@@ -27,7 +27,7 @@ wget https://github.com/SourceLab081/files/raw/refs/heads/main/build_kernel.sh
 # bpf_gf-fog/arch/arm64/configs/vendor/fog-halium_defconfig
 export config="vendor/fog-perf_defconfig"
 export variant="aospa"
-export eva="yes" proton="no" KSUN_SUSFS="no" PATCH_SUSFS="no" fromFile="no" halium="no"
+export eva="no" proton="yes" KSUN_SUSFS="no" PATCH_SUSFS="no" fromFile="no" halium="no"
 #/SourceLab081/greenforce/blob/bpf_gf-fog
 export branch="calcite-motregen" repo="aospa-slab/kernel_fog"
 #export branch="main-a16-sm8250-base" repo="SourceLab081/sm6225-main"
@@ -45,7 +45,7 @@ export kernel_src+="--depth 1 -b $branch https://github.com/$repo"
 #export config="vendor/fog-hybris_defconfig-sfos"
 #export config="vendor/fog-droidian_defconfig"
 #export kernel_src="--depth=1 -b fog https://github.com/SourceLab081/halium_kernel"
- # circleci 20
+ # circleci 21
  #wget https://github.com/SourceLab081/uploadz/releases/download/v0.2.2/hybris_kernel_origFog-src.zip
  #export file_src="hybris_kernel_origFog-src.zip"
 
