@@ -25,15 +25,16 @@ wget https://github.com/SourceLab081/files/raw/refs/heads/main/build_kernel.sh
 #main-a16-sm8250-base
 #main-a16-sm8250-base-ksun-susfs 
 # bpf_gf-fog/arch/arm64/configs/vendor/fog-halium_defconfig
-export config="vendor/fog-perf_defconfig"
-export variant="aospa"
-export eva="no" proton="yes" KSUN_SUSFS="no" PATCH_SUSFS="no" fromFile="no" halium="no"
+export config="vendor/xiaomi/fog.config"
+#"vendor/fog-perf_defconfig"
+export variant="calcite"
+export eva="no" neutron="no" proton="yes" GIT_SUBMODULES="no" KSUN_SUSFS="no" PATCH_SUSFS="no" fromFile="no" halium="no"
 #/SourceLab081/greenforce/blob/bpf_gf-fog
 export branch="calcite-motregen" repo="aospa-slab/kernel_fog"
 #export branch="main-a16-sm8250-base" repo="SourceLab081/sm6225-main"
 #branch="main-a17-sm8250-base-bakasu"
 
-if [ "$KSUN_SUSFS" = "yes" ]; then
+if [ "$GIT_SUBMODULES" = "yes" ]; then
      export kernel_src=" --recurse-submodules " 
 else
      export kernel_src="" 
@@ -45,7 +46,7 @@ export kernel_src+="--depth 1 -b $branch https://github.com/$repo"
 #export config="vendor/fog-hybris_defconfig-sfos"
 #export config="vendor/fog-droidian_defconfig"
 #export kernel_src="--depth=1 -b fog https://github.com/SourceLab081/halium_kernel"
- # circleci 22
+ # circleci 24
  #wget https://github.com/SourceLab081/uploadz/releases/download/v0.2.2/hybris_kernel_origFog-src.zip
  #export file_src="hybris_kernel_origFog-src.zip"
 
