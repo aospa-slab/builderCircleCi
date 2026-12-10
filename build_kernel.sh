@@ -81,26 +81,32 @@ elif [ "$proton" = "yes" ]; then
   HOSTAR="aarch64-linux-gnu-ar"
   CLANG_TRIPLE="aarch64-linux-gnu-"
 elif [ "$neutron" = "yes" ]; then
-  mkdir -p folds/neutron
-  git clone --depth=1 https://gitlab.com/dakkshesh07/neutron-clang folds/neutron
+  mkdir -p $curDir/folds/neutron
+  cd $curDir/folds/neutron
+  curl -LO "https://raw.githubusercontent.com/Neutron-Toolchains/antman/main/antman"
+      if ! bash antman -S=latest &>/dev/null; then
+        exit 1
+  fi
+  #git clone --depth=1 https://gitlab.com/dakkshesh07/neutron-clang folds/neutron
   export PATH="${curDir}"/folds/neutron/bin:${PATH}
   export SUBARCH="ARM64" \
-  CROSS_COMPILE="aarch64-linux-gnu-"
-  CROSS_COMPILE_ARM32="arm-linux-gnueabi-"
-  CC="clang"
-  AR="aarch64-linux-gnu-ar"
-  AS="aarch64-linux-gnu-as"
-  NM="aarch64-linux-gnu-nm"
-  LD="aarch64-linux-gnu-ld"
-  STRIP="aarch64-linux-gnu-strip"
-  OBJCOPY="aarch64-linux-gnu-objcopy"
-  OBJDUMP="aarch64-linux-gnu-objdump"
-  OBJSIZE="aarch64-linux-gnu-size"
-  READELF="aarch64-linux-gnu-readelf"
-  HOSTCC="clang"
-  HOSTCXX="clang++"
-  HOSTAR="aarch64-linux-gnu-ar"
-  CLANG_TRIPLE="aarch64-linux-gnu-"
+      CROSS_COMPILE="aarch64-linux-gnu-" \
+      CROSS_COMPILE_ARM32="arm-linux-gnueabi-" \
+      CROSS_COMPILE_COMPAT="arm-linux-gnueabi-" \
+      CC=clang \
+      LD=ld.lld \
+      NM=llvm-nm \
+      AR=llvm-ar \
+      STRIP=llvm-strip \
+      OBJCOPY=llvm-objcopy \
+      OBJDUMP=llvm-objdump \
+      READELF=llvm-readelf \
+      LLVM_IAS=1 \
+      HOSTCC=clang \
+      HOSTCXX=clang++ \
+      HOSTLD=ld.lld \
+      HOSTAR=llvm-ar 
+  cd $curDir
   elif [ "$protonNLos" = "yes" ]; then
   wget https://github.com/kdrag0n/proton-clang/archive/refs/heads/master.zip
   unzip master.zip -d folds/
