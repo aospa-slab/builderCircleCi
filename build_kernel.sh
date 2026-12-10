@@ -28,7 +28,7 @@ else
     git clone $kernel_src kernel_src
 fi
 
-wget https://github.com/aospa-slab/builderCircleCi/raw/refs/heads/main/telegramUploader.sh && chmod +x telegramUploader.sh
+wget -O telegramUploader.sh https://github.com/aospa-slab/builderCircleCi/raw/refs/heads/main/telegramUploader.sh && chmod +x telegramUploader.sh
 git clone --depth=1 -b master https://github.com/SourceLab081/AnyKernel3 "$AK3_DIR";
 if [ "$eva" = "yes" ]; then
     cd $curDir/folds
@@ -84,9 +84,7 @@ elif [ "$neutron" = "yes" ]; then
   mkdir -p $curDir/folds/neutron
   cd $curDir/folds/neutron
   curl -LO "https://raw.githubusercontent.com/Neutron-Toolchains/antman/main/antman"
-      if ! bash antman -S=latest &>/dev/null; then
-        exit 1
-  fi
+  bash antman -S=latest 
   #git clone --depth=1 https://gitlab.com/dakkshesh07/neutron-clang folds/neutron
   export PATH="${curDir}"/folds/neutron/bin:${PATH}
   export SUBARCH="ARM64" \
