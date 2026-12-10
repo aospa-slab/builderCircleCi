@@ -87,19 +87,26 @@ elif [[ "$neutron_clang" == "yes" ]]; then
   bash antman -S=latest 
   #git clone --depth=1 https://gitlab.com/dakkshesh07/neutron-clang folds/neutron
   export PATH="${curDir}"/folds/neutron/bin:${PATH}
-  export SUBARCH="arm64" \
-    ARCH="arm64" \
-    CC=clang \
-    LD=ld.lld \
-    AR=llvm-ar \
-    NM=llvm-nm \
-    OBJCOPY=llvm-objcopy \
-    OBJDUMP=llvm-objdump \
-    STRIP=llvm-strip \
-    CLANG_TRIPLE=aarch64-linux-gnu- \
-    CROSS_COMPILE=aarch64-linux-gnu- \
-    CROSS_COMPILE_ARM32=arm-linux-gnueabi-
-  ls -la   
+  export SUBARCH="ARM64" \
+      ARCH="arm64" \
+      CROSS_COMPILE="aarch64-linux-gnu-" \
+      CROSS_COMPILE_ARM32="arm-linux-gnueabi-" \
+      CROSS_COMPILE_COMPAT="arm-linux-gnueabi-" \
+      CC="clang" \
+      LD="ld.lld" \
+      NM="llvm-nm" \
+      AR="llvm-ar" \
+      STRIP="llvm-strip" \
+      OBJCOPY="llvm-objcopy" \
+      OBJDUMP="llvm-objdump" \
+      READELF="llvm-readelf" \
+      LLVM="1" \
+      LLVM_IAS="1" \
+      HOSTCC="clang" \
+      HOSTCXX="clang++" \
+      HOSTLD="ld.lld" \
+      HOSTAR="llvm-ar" 
+  ls -al bin/
   cd $curDir
   elif [[ "$protonNLos" == "yes" ]]; then
   wget https://github.com/kdrag0n/proton-clang/archive/refs/heads/master.zip
