@@ -25,8 +25,8 @@ wget -O build_kernel.sh https://github.com/aospa-slab/builderCircleCi/raw/refs/h
 #main-a16-sm8250-base
 #main-a16-sm8250-base-ksun-susfs 
 # bpf_gf-fog/arch/arm64/configs/vendor/fog-halium_defconfig
-export config="vendor/xiaomi/fog.config"
-#"vendor/fog-perf_defconfig"
+#export config="vendor/xiaomi/fog.config"
+export config="vendor/fog2-perf_defconfig"
 export variant="calcite"
 #export eva="no" neutron="yes" proton="no" GIT_SUBMODULES="no" KSUN_SUSFS="no" PATCH_SUSFS="no" fromFile="no" halium="no"
 export neutron_clang="yes"
