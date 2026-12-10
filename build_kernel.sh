@@ -104,6 +104,7 @@ elif [ "$neutron" = "yes" ]; then
       HOSTCXX=clang++ \
       HOSTLD=ld.lld \
       HOSTAR=llvm-ar 
+  
   cd $curDir
   elif [ "$protonNLos" = "yes" ]; then
   wget https://github.com/kdrag0n/proton-clang/archive/refs/heads/master.zip
