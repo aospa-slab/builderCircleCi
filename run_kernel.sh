@@ -29,7 +29,7 @@ export config="vendor/xiaomi/fog.config"
 #"vendor/fog-perf_defconfig"
 export variant="calcite"
 #export eva="no" neutron="yes" proton="no" GIT_SUBMODULES="no" KSUN_SUSFS="no" PATCH_SUSFS="no" fromFile="no" halium="no"
-export neutron="yes"
+export neutron_clang="yes"
 #/SourceLab081/greenforce/blob/bpf_gf-fog
 export branch="calcite-motregen" repo="aospa-slab/kernel_fog"
 #export branch="main-a16-sm8250-base" repo="SourceLab081/sm6225-main"

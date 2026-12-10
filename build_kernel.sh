@@ -20,6 +20,8 @@ curDir=`pwd`
 #export KBUILD_BUILD_USER=nobody
 #export KBUILD_BUILD_HOST=android-build
 
+neutron_clang="yes"
+
 mkdir -p $(pwd)/folds
 
 if [ "$fromFile" = "yes" ]; then
@@ -80,7 +82,7 @@ elif [[ "$proton" == "yes" ]]; then
   HOSTCXX="clang++"
   HOSTAR="aarch64-linux-gnu-ar"
   CLANG_TRIPLE="aarch64-linux-gnu-"
-elif [[ "$neutron" == "yes" ]]; then
+elif [[ "$neutron_clang" == "yes" ]]; then
   mkdir -p $curDir/folds/neutron
   cd $curDir/folds/neutron
   curl -LO "https://raw.githubusercontent.com/Neutron-Toolchains/antman/main/antman"
