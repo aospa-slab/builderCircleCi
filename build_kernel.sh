@@ -30,7 +30,7 @@ fi
 
 wget -O telegramUploader.sh https://github.com/aospa-slab/builderCircleCi/raw/refs/heads/main/telegramUploader.sh && chmod +x telegramUploader.sh
 git clone --depth=1 -b master https://github.com/SourceLab081/AnyKernel3 "$AK3_DIR";
-if [ "$eva" = "yes" ]; then
+if [[ "$eva" == "yes" ]]; then
     cd $curDir/folds
     wget https://github.com/mvaisakh/gcc-build/releases/download/04012026/eva-gcc-arm-04012026.xz
     wget https://github.com/mvaisakh/gcc-build/releases/download/04012026/eva-gcc-arm64-04012026.xz    
@@ -55,7 +55,7 @@ if [ "$eva" = "yes" ]; then
   HOSTAR="aarch64-elf-ar"
   pwd;ls -la .
   cd $curDir
-elif [ "$proton" = "yes" ]; then
+elif [[ "$proton" == "yes" ]]; then
   wget https://github.com/kdrag0n/proton-clang/archive/refs/heads/master.zip
   unzip master.zip -d folds/
   mv folds/proton-clang-master folds/proton
@@ -80,7 +80,7 @@ elif [ "$proton" = "yes" ]; then
   HOSTCXX="clang++"
   HOSTAR="aarch64-linux-gnu-ar"
   CLANG_TRIPLE="aarch64-linux-gnu-"
-elif [ "$neutron" = "yes" ]; then
+elif [[ "$neutron" == "yes" ]]; then
   mkdir -p $curDir/folds/neutron
   cd $curDir/folds/neutron
   curl -LO "https://raw.githubusercontent.com/Neutron-Toolchains/antman/main/antman"
@@ -106,7 +106,7 @@ elif [ "$neutron" = "yes" ]; then
       HOSTAR=llvm-ar 
   
   cd $curDir
-  elif [ "$protonNLos" = "yes" ]; then
+  elif [[ "$protonNLos" == "yes" ]]; then
   wget https://github.com/kdrag0n/proton-clang/archive/refs/heads/master.zip
   unzip master.zip -d folds/
   mv folds/proton-clang-master folds/proton

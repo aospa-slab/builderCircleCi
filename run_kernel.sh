@@ -47,10 +47,10 @@ export kernel_src+="--depth 1 -b $branch https://github.com/$repo"
 #export config="vendor/fog-hybris_defconfig-sfos"
 #export config="vendor/fog-droidian_defconfig"
 #export kernel_src="--depth=1 -b fog https://github.com/SourceLab081/halium_kernel"
- # circleci 27
+ # circleci 29
  #wget https://github.com/SourceLab081/uploadz/releases/download/v0.2.2/hybris_kernel_origFog-src.zip
  #export file_src="hybris_kernel_origFog-src.zip"
 
-. build_kernel.sh
+bash build_kernel.sh
 
  echo "end"
