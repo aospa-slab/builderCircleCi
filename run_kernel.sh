@@ -27,7 +27,7 @@ wget https://github.com/SourceLab081/files/raw/refs/heads/main/build_kernel.sh
 # bpf_gf-fog/arch/arm64/configs/vendor/fog-halium_defconfig
 export config="vendor/fog-perf_defconfig"
 export variant="aospa"
-export eva="no" proton="yes" KSUN_SUSFS="no" PATCH_SUSFS="no" fromFile="no" halium="no"
+export eva="yes" proton="no" KSUN_SUSFS="no" PATCH_SUSFS="no" fromFile="no" halium="no"
 #/SourceLab081/greenforce/blob/bpf_gf-fog
 export branch="calcite-motregen" repo="aospa-slab/kernel_fog"
 #export branch="main-a16-sm8250-base" repo="SourceLab081/sm6225-main"
