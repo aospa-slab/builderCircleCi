@@ -20,8 +20,6 @@ curDir=`pwd`
 #export KBUILD_BUILD_USER=nobody
 #export KBUILD_BUILD_HOST=android-build
 
-neutron_clang="yes"
-
 mkdir -p $(pwd)/folds
 
 if [ "$fromFile" = "yes" ]; then

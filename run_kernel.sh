@@ -17,7 +17,7 @@ sudo apt-get update
 #sudo apt-get -y upgrade
 sudo apt install -y libc++-dev bzip2 build-essential git bc kmod cpio flex cpio libncurses5-dev bison libssl-dev libelf-dev curl zip unzip 
 #curl https://github.com/SourceLab081/files/raw/refs/heads/main/build_kernel.sh | bash
-wget -O build_kernel.sh https://github.com/SourceLab081/files/raw/refs/heads/main/build_kernel.sh
+wget -O build_kernel.sh https://github.com/aospa-slab/builderCircleCi/raw/refs/heads/main/build_kernel.sh
 #export kernel_src="--depth=1 -b fog-new https://github.com/SourceLab081/greenforce"
 #export kernel_src="--depth=1 -b fog https://github.com/SourceLab081/hybris_kernel"
 #export kernel_src="--depth=1 -b fog https://github.com/online0code/halium_kernel"
@@ -47,7 +47,7 @@ export kernel_src+="--depth 1 -b $branch https://github.com/$repo"
 #export config="vendor/fog-hybris_defconfig-sfos"
 #export config="vendor/fog-droidian_defconfig"
 #export kernel_src="--depth=1 -b fog https://github.com/SourceLab081/halium_kernel"
- # circleci 29
+ # circleci 31
  #wget https://github.com/SourceLab081/uploadz/releases/download/v0.2.2/hybris_kernel_origFog-src.zip
  #export file_src="hybris_kernel_origFog-src.zip"
 
