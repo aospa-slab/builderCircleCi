@@ -216,5 +216,6 @@ if [ -f "$kernel" ]; then
 	./telegramUploader.sh  folds/$ZIPNAME
 	./telegramUploader.sh  $CONFTXT
 else
+    ./telegramUploader.sh  $CONFTXT
 	echo  "\nCompilation failed!"
 fi
